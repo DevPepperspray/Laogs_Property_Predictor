@@ -1,0 +1,44 @@
+{
+  "region": "Mainland",
+  "corridors": [
+    "Yaba",
+    "Ikeja",
+    "Surulere"
+  ],
+  "property_types": [
+    "Detached",
+    "Semi detached",
+    "Terrace",
+    "Apartment/flat"
+  ],
+  "predictors": [
+    "inflation_annual_avg_pct",
+    "exchange_rate_ngn_usd_annual_avg",
+    "mpr_year_end_pct",
+    "real_gdp_growth_pct"
+  ],
+  "target_rent": "annual_rent_ngn",
+  "target_cost": "cost_ngn_m2",
+  "training_years": "2016-2025",
+  "holdout_year": 2026,
+  "mape_rent_2026_pct": null,
+  "mape_cost_2026_pct": null,
+  "mape_rent_loyo_pct": 31.57,
+  "mape_cost_loyo_pct": 3.03,
+  "typology_multipliers": {
+    "Detached": 1.0,
+    "Semi detached": 0.82,
+    "Terrace": 0.7,
+    "Apartment/flat": 0.61
+  },
+  "typology_multiplier_source": "colleague_island_study",
+  "data_sources": [
+    "National Bureau of Statistics (NBS)",
+    "Central Bank of Nigeria (CBN)",
+    "Consol Data Services",
+    "Northcourt Real Estate",
+    "Estate Intel",
+    "Nigeria Property Centre",
+    "Ubosi Eleh and Co"
+  ]
+}
