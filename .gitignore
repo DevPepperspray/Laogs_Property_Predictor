@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.pyc
+venv/
+.venv/
+.vscode/
+.idea/
+*.csv
+*.xlsx
+*.ipynb
+figures/
+outputs/
+.DS_Store
+Thumbs.db
